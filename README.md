@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/estate-banner.svg" alt="vixygrey — the estate" width="100%">
+  <img src="./.assets/vixygrey-masthead.png" alt="vixygrey, the estate: a manor under a full moon, with crimson lit windows and a blossoming branch" width="100%">
 </p>
 
 <p align="center">
