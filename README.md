@@ -30,9 +30,9 @@ Mind the briars. Everything here is open source, and most of it bites.
 
 ---
 
-<p align="center"><sub>
-  <b>Grimoire</b> · Rust · TypeScript · NixOS · CachyOS · AWS CDK · MCP
-</sub></p>
+### 📜 Grimoire
+
+Rust · TypeScript · NixOS · CachyOS · AWS CDK · MCP
 
 ---
 
