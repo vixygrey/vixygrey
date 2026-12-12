@@ -33,6 +33,6 @@ Mind the briars. Everything here is open source, and most of it bites.
 ### 🦇 Summoning
 
 Need a CIO/CTO who takes your compliance seriously and your legacy systems personally?
-Find me at **[vixentec.com](https://vixentec.com)**. (under renovation)
+Find me at **[vixentec.com](https://vixentec.com)**. (Under Renovation. Try hello@vixentec.com until the dawn comes)
 
 <p align="center">🌸</p>
