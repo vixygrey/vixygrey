@@ -18,19 +18,23 @@ This is the master guide for **the estate**, the visual theme across [vixygrey](
 
 **Why.** The masthead is the whole estate seen from the gate, and the blossom branch carries the 🌸 mark into the artwork. The avatar is the one who keeps it: the vixen of *vixygrey* and VixenTec.
 
-## The grounds
+## The rooms
 
 | Glyph | Room | Repo | Motif |
 |:-:|---|---|---|
 | 🍄 | the manor | [Wychhollow](https://github.com/vixygrey/wychhollow) | Manor under a full moon |
-| 🗝️ | the crypt | [Briarcrypt](https://github.com/vixygrey/briarcrypt) | Briar-wrapped crypt with a glowing keyhole |
-| 🔮 | the wards | [Hexward](https://github.com/vixygrey/hexward-mcp) | Unicursal hexagram sigil in a hexagon, crescent at its heart |
-| ⚖️ | the tribunal | [Malefica](https://github.com/vixygrey/malefica-mcp) | Scales weighing a petal against a gem |
-| 🕯️ | consecrated ground | [Hallow](https://github.com/vixygrey/hallow) | Candles on an altar under a crescent moon |
-| 🌸 | the study | [vixentec-site](https://github.com/vixygrey/vixentec-site) | Full moon behind a blossoming branch |
+| 🗝️ | the strongroom | [Briarcrypt](https://github.com/vixygrey/briarcrypt) | Briar-wrapped iron door with a glowing keyhole |
+| 🔮 | the scrying room | [Hexward](https://github.com/vixygrey/hexward-mcp) | Unicursal hexagram sigil in a hexagon, crescent at its heart |
+| ⚖️ | the inquest | [Malefica](https://github.com/vixygrey/malefica-mcp) | Scales weighing a petal against a gem |
+| 🕯️ | the threshold | [Hallow](https://github.com/vixygrey/hallow) | Candles on a doorstep under a crescent moon |
+| 🌸 | the parlour | [vixentec-site](https://github.com/vixygrey/vixentec-site) | Full moon behind a blossoming branch |
+| 🌿 | the grounds | [Hedgewitch](https://github.com/vixygrey/hedgewitch) | Briar hedge under a crescent moon, shears resting on it, one pressed blossom |
+| 🖼️ | the gallery | [Gildframe](https://github.com/vixygrey/gildframe) | Ornate empty portrait frame in Bone line-work, a petal caught on its lower edge |
+| 📖 | the library | [Wyrdleaf](https://github.com/vixygrey/wyrdleaf) | Open book whose pages root into the ground, a Crimson thread linking two pages |
 
 Each room's guide lives in `.assets/BRAND.md`, except Hexward's and Malefica's, which live in `docs/assets/BRAND.md` because their decision records link there.
-VixenTec shares 🌸 with the profile, because the sakura is the VixenTec mark; it is the study, where the estate does its business, so its site keeps the theme to colour, type and art.
+VixenTec shares 🌸 with the profile, because the sakura is the VixenTec mark; it is the parlour, where the estate receives its guests and does its business, so its site keeps the theme to colour, type and art.
+Hedgewitch, Gildframe and Wyrdleaf are seedlings: their rooms, glyphs and motifs are set, and their art is still to be painted.
 
 A new repo joining the estate gets a room name, a glyph not used above, a motif of its own, and the same masthead and social preview layouts.
 
