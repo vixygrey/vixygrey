@@ -110,7 +110,22 @@ A thin Crimson rule sits between the room title and the tagline, running the ful
 - Profile README sections use an emoji heading and are separated by horizontal rules.
 - After the glyph comes the hook, a short gothic line, then a plain sentence saying what the repo actually is.
 - Keep it dry and witty rather than edgy. The aim is "unholy by night," not horror.
-- Never let the theme hide technical facts. Commands, APIs and docs stay plain.
+- Never let the theme hide technical facts. The [Theme rules](#theme-rules) say what stays plain.
+
+## Theme rules
+
+The theme is a layer of names and decoration over plain, working software.
+These rules hold in every room.
+
+1. Anything a person or program must act on, copy, or parse stays plain: errors, approval prompts, safety notices, install and setup instructions, logs, alerts, and machine-readable output.
+2. Model-facing text stays plain: tool names, descriptions, schemas, results, prompts, and hook messages.
+3. Names may be themed: projects, components, files, modules, options, and labels. GitHub default labels keep their default names, and a command that other programs call has one stable name.
+4. Every themed word has a plain meaning, shown near its first use on a page.
+5. A themed word has one meaning across the estate, or appears in only one room.
+6. The theme never makes light of real people who were persecuted, tortured, or executed.
+7. A room may adopt stricter rules, and its own rules win inside it.
+
+Hexward and Malefica adopt stricter rules, set in Hexward ADR-0031 and Malefica ADR-0005.
 
 ## Don't
 
