@@ -31,6 +31,7 @@ This is the master guide for **the estate**, the visual theme across [vixygrey](
 | 🌿 | the grounds | [Hedgewitch](https://github.com/vixygrey/hedgewitch) | Briar hedge under a crescent moon, shears resting on it, one pressed blossom |
 | 🖼️ | the gallery | [Gildframe](https://github.com/vixygrey/gildframe) | Ornate empty portrait frame in Bone line-work, a petal caught on its lower edge |
 | 📖 | the library | [Wyrdleaf](https://github.com/vixygrey/wyrdleaf) | Open book whose pages root into the ground, a Crimson thread linking two pages |
+| 🌱 | the nursery | [Quickening](https://github.com/vixygrey/quickening) | Seedling in a clay pot on a nursery windowsill under a crescent moon, one petal on the sill |
 
 Each room's guide lives in `.assets/BRAND.md`, except Hexward's and Malefica's, which live in `docs/assets/BRAND.md` because their decision records link there.
 VixenTec shares 🌸 with the profile, because the sakura is the VixenTec mark; it is the parlour, where the estate receives its guests and does its business, so its site keeps the theme to colour, type and art.
