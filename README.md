@@ -30,6 +30,7 @@ Mind the briars. Everything here is open source, and most of it bites.
 | 🌿  | **[Hedgewitch](https://github.com/vixygrey/hedgewitch)** | **The grounds.** Walks every repo, prunes what has withered, and presses retired projects into deliberate archives. _Seedling._ |
 | 🖼️  | **[Gildframe](https://github.com/vixygrey/gildframe)**   | **The gallery.** One palette, hung in every room: themes, mastheads and likeness checks from a single KDL file. _Seedling._ |
 | 📖  | **[Wyrdleaf](https://github.com/vixygrey/wyrdleaf)**     | **The library.** Linked notes, a graph and diagrams in the terminal, with locked shelves agents can't read. _Seedling._   |
+| 🌱  | **[Quickening](https://github.com/vixygrey/quickening)** | **The nursery.** Where every new room starts: scaffolds a project with the estate's agent rules, brand guide and decision records. |
 
 ---
 
