@@ -1,0 +1,14 @@
+# Dependabot keeps the Landing release in .github/workflows/land.yml current.
+#
+# The cooldown means a version is not adopted the day it is published.
+# Security updates ignore the cooldown.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "ci(deps)"
