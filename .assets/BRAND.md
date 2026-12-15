@@ -74,6 +74,8 @@ Always give the masthead descriptive alt text, since the name and tagline only e
 | Names, moon | Bone | `#F6ECE4` |
 | Tagline text | Mist | `#D9C3C8` |
 
+The estate's colours live in one file: [`palettes/estate.kdl`](https://github.com/vixygrey/gildframe/blob/main/palettes/estate.kdl) in [Gildframe](https://github.com/vixygrey/gildframe), the gallery. It is the single source of the estate's colours, holding these seven art colours and the interface colours (themes for terminals, editors, desktops and pages) alike, per [ADR-0002](https://github.com/vixygrey/gildframe/blob/main/docs/decisions/0002-one-estate-palette.md). Change a colour there first; the table above is for reading and matches `estate.kdl`.
+
 The background is always a vertical gradient from Nightshade to Wine. Crimson is the only saturated color, so keep it to small accents: the manor's windows, the rule under the room title, the vixen's sigil and eye. The moon is Bone with a soft pale halo where it meets the sky. Blossom petals drift across every piece in small numbers: five or six, never a flurry.
 
 ## Typography
