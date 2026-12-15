@@ -27,7 +27,7 @@ Mind the briars. Everything here is open source, and most of it bites.
 | 🔮  | **[Hexward](https://github.com/vixygrey/hexward-mcp)**   | **The scrying room.** An MCP server and Rust library that shows coding agents a repo's true structure and rules.        |
 | ⚖️  | **[Malefica](https://github.com/vixygrey/malefica-mcp)** | **The inquest.** Checks the bloodline of every line an agent writes. _Proof, not testimony._                             |
 | 🕯️  | **[Hallow](https://github.com/vixygrey/hallow)**         | **The threshold.** _Nothing enters uninvited._ The workstation everything else is built on, set up in one rite.          |
-| 🌸  | **[VixenTec](https://github.com/vixygrey/vixentec-site)** | **The parlour.** Where the estate receives its guests and does its business: the static front door for vixentec.com. _Under renovation._ |
+| 🦊  | **[VixenTec](https://github.com/vixygrey/vixentec-site)** | **The parlour.** Where the estate receives its guests and does its business: the static front door for vixentec.com. _Under renovation._ |
 | 🌿  | **[Hedgewitch](https://github.com/vixygrey/hedgewitch)** | **The grounds.** Walks every repo, prunes what has withered, and presses retired projects into deliberate archives. _Seedling._ |
 | 🖼️  | **[Gildframe](https://github.com/vixygrey/gildframe)**   | **The gallery.** One palette, hung in every room: themes, mastheads and likeness checks from a single KDL file. _Seedling._ |
 | 📖  | **[Wyrdleaf](https://github.com/vixygrey/wyrdleaf)**     | **The library.** Linked notes, a graph and diagrams in the terminal, with locked shelves agents can't read. _Seedling._   |
