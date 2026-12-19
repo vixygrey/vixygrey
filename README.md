@@ -37,7 +37,7 @@ Mind the briars. Everything here is open source, and most of it bites.
 
 ### 📜 Grimoire
 
-Rust · TypeScript · NixOS · AWS CDK · MCP · HTML · CSS
+Rust · TypeScript · CachyOS · AWS CDK · MCP · HTML · CSS
 
 ---
 
