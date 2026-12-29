@@ -14,7 +14,7 @@ Follow it for everything this file doesn't cover.
 | **Bio** | 🌸 Compliance-minded by day, unholy by night. Bites only bad architecture. |
 | **Avatar** | A vixen sitting before a full moon |
 
-**Masthead motif.** A gothic manor in silhouette under a full moon: a tall spired tower, a gabled roof with iron cresting, leaf-green lit windows, and thorny vines and ferns at its foot. A dark branch of cherry blossoms reaches in from the top-right corner across the moon, and a few loose petals drift toward the text.
+**Masthead motif.** A gothic manor in silhouette under a full moon: a tall spired tower, a gabled roof with iron cresting, leaf-green lit windows, and ferns at its foot. A dark branch of cherry blossoms reaches in from the top-right corner across the moon, and a few loose petals drift toward the text.
 
 **Avatar motif.** A vixen in silhouette, sitting in profile and looking up and to the left, framed by a full moon. A small leaf-green crescent-and-star sigil hovers above her brow, where a faint leaf-green glow marks her eye. Loose petals drift on either side of the moon.
 
