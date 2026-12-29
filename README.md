@@ -18,26 +18,27 @@ Mind the briars. Everything here is open source, and most of it bites.
 
 ---
 
-### 🕯️ The rooms
+### 🏰 The rooms
 
-|     | Room                                                     | What lives there                                                                                                         |
-| :-: | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| 🍄  | **[Wychhollow](https://github.com/vixygrey/wychhollow)** | **The manor.** A personal cloud of mail, photos, git and DNS, raised on NixOS and AWS CDK.                               |
-| 🗝️  | **[Briarcrypt](https://github.com/vixygrey/briarcrypt)** | **The strongroom.** Secrets kept under lock and briar: a local-first password and secret manager with one encrypted vault. |
-| 🔮  | **[Hexward](https://github.com/vixygrey/hexward-mcp)**   | **The scrying room.** An MCP server and Rust library that shows coding agents a repo's true structure and rules.        |
-| ⚖️  | **[Malefica](https://github.com/vixygrey/malefica-mcp)** | **The inquest.** Checks the bloodline of every line an agent writes. _Proof, not testimony._                             |
-| 🕯️  | **[Hallow](https://github.com/vixygrey/hallow)**         | **The threshold.** _Nothing enters uninvited._ The workstation everything else is built on, set up in one rite.          |
-| 🦊  | **[VixenTec](https://github.com/vixygrey/vixentec-site)** | **The parlour.** Where the estate receives its guests and does its business: the static front door for vixentec.com. _Under renovation._ |
-| 🌿  | **[Hedgewitch](https://github.com/vixygrey/hedgewitch)** | **The grounds.** Walks every repo, prunes what has withered, and presses retired projects into deliberate archives. _Seedling._ |
-| 🖼️  | **[Gildframe](https://github.com/vixygrey/gildframe)**   | **The gallery.** One palette, hung in every room: themes, mastheads and likeness checks from a single KDL file. _Seedling._ |
-| 📖  | **[Wyrdleaf](https://github.com/vixygrey/wyrdleaf)**     | **The library.** Linked notes, a graph and diagrams in the terminal, with locked shelves agents can't read. _Seedling._   |
-| 🌱  | **[Quickening](https://github.com/vixygrey/quickening)** | **The nursery.** Where every new room starts: scaffolds a project with the estate's agent rules, brand guide and decision records. |
+|     | Room | What lives there | Status |
+| :-: | ---- | ---------------- | ------ |
+| 🍄 | **[Wychhollow](https://github.com/vixygrey/wychhollow)** | **The manor.** A self-hosted personal cloud for mail, photos, git and DNS, built on NixOS and AWS CDK, private behind WireGuard. | early development |
+| 🗝️ | **[Briarcrypt](https://github.com/vixygrey/briarcrypt)** | **The strongroom.** A local-first password and secret manager in Rust, with every secret in one encrypted vault file you own. | early development |
+| 🔮 | **[Hexward](https://github.com/vixygrey/hexward-mcp)** | **The scrying room.** A Rust library, MCP server and CLI that lets coding agents read and edit code grounded in its real structure, with edits that can't clobber and rules that hold. | early development |
+| ⚖️ | **[Malefica](https://github.com/vixygrey/malefica-mcp)** | **The inquest.** _Proof, not testimony._ A Rust MCP server and CLI that makes agent-written code provably test-verified, with evidence beside every commit. | early development |
+| 🕯️ | **[Hallow](https://github.com/vixygrey/hallow)** | **The threshold.** _Nothing enters uninvited._ Sets up a CachyOS workstation, its packages, configuration and the estate's theme, with one run of `./install`. | working |
+| 🦊 | **[VixenTec](https://github.com/vixygrey/vixentec-site)** | **The parlour.** Where the estate receives its guests and does its business: the one-page site for vixentec.com. | early development |
+| 🌿 | **[Hedgewitch](https://github.com/vixygrey/hedgewitch)** | **The grounds.** A Rust CLI that walks every repo for stale dependencies, leftovers and drift, prunes what has withered, checks decision records and specs, and presses retired projects into deliberate archives. | released |
+| 🖼️ | **[Gildframe](https://github.com/vixygrey/gildframe)** | **The gallery.** One palette, hung in every room: themes, mastheads and likeness checks from a single KDL file. | early development |
+| 📖 | **[Wyrdleaf](https://github.com/vixygrey/wyrdleaf)** | **The library.** Linked notes, a graph and diagrams in the terminal, with locked shelves agents can't read. | pre-implementation |
+| 🌱 | **[Quickening](https://github.com/vixygrey/quickening)** | **The nursery.** Where every new room starts: scaffolds a project with the estate's agent rules, brand guide and decision records. | working |
+| 📜 | **[Muniment](https://github.com/vixygrey/muniment)** | **The muniment room.** _Set down once, kept for every room._ The estate-wide decision records, theme rules and master brand guide. | in use |
 
 ---
 
-### 📜 Grimoire
+### 🪄 Grimoire
 
-Rust · TypeScript · CachyOS · AWS CDK · MCP · HTML · CSS
+Rust · TypeScript · NixOS · CachyOS · AWS CDK · MCP · HTML · CSS
 
 ---
 
