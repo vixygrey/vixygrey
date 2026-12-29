@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
+<!-- Drawn by gildframe frame with the `vixygrey` motif, the `estate` palette and seed 13160478588458406076. -->
+<title id="title">vixygrey, the estate</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2423"/><stop offset="1" stop-color="#41504A"/></linearGradient>
+<radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F8F8F2"/><stop offset=".7" stop-color="#F8F8F2"/><stop offset="1" stop-color="#F8F8F2" stop-opacity="0"/></radialGradient>
+<path id="petal" d="M0 -10 C7 -10 10 -3 0 10 C-10 -3 -7 -10 0 -10 Z" fill="#FFC2EC"/>
+<filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="mist" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.004 0.03" numOctaves="3" seed="7960"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.6 -0.75" result="wisps"/><feFlood flood-color="#D5ECDC"/><feComposite in2="wisps" operator="in"/></filter>
+<filter id="grain" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4395"/><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.25" result="specks"/><feFlood flood-color="#F8F8F2"/><feComposite in2="specks" operator="in"/></filter>
+<linearGradient id="mist-down" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F8F2" stop-opacity="0"/><stop offset="1" stop-color="#F8F8F2"/></linearGradient>
+<linearGradient id="mist-across" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F8F8F2" stop-opacity="0"/><stop offset=".3" stop-color="#F8F8F2"/></linearGradient>
+<mask id="mist-fade"><rect x="477.9" y="178" width="722.1" height="90" fill="url(#mist-down)"/></mask>
+<mask id="mist-edge"><rect x="477.9" y="178" width="722.1" height="90" fill="url(#mist-across)"/></mask>
+</defs>
+<rect width="1200" height="300" fill="url(#sky)"/>
+<path d="M0 268 L0 220.4 L24 223.3 L48 221.2 L72 231.1 L96 220 L120 210.3 L144 203.6 L168 195 L192 199.1 L216 195.9 L240 204.3 L264 200.7 L288 195.8 L312 203.6 L336 207.7 L360 212.7 L384 224.5 L408 228 L432 225.6 L456 224.5 L480 218 L504 210.5 L528 204.8 L552 207.9 L576 200.4 L600 197.8 L624 198.1 L648 192.6 L672 190.7 L696 198.4 L720 207.1 L744 212.1 L768 224.1 L792 226.1 L816 223.1 L840 217.8 L864 219.5 L888 213.9 L912 218.6 L936 213.1 L960 209.7 L984 204.4 L1008 193.6 L1032 189.3 L1056 192.6 L1080 204.1 L1104 208.4 L1128 218.5 L1152 218.4 L1176 210.9 L1200 218.5 L1200 268 Z" fill="#161A19" opacity=".28"/>
+<path d="M0 268 L0 245.5 L16 241.6 L32 242 L48 246.8 L64 241.2 L80 242.7 L96 238.9 L112 239.8 L128 235.6 L144 234.5 L160 233.3 L176 232.2 L192 236.5 L208 242.6 L224 245.5 L240 248.8 L256 250.8 L272 248.9 L288 248.6 L304 244.8 L320 244.8 L336 246.7 L352 249.3 L368 247.3 L384 250.8 L400 248.5 L416 239.2 L432 237.6 L448 233.3 L464 231.4 L480 233.9 L496 232.6 L512 241.4 L528 244.4 L544 241.6 L560 244.3 L576 246.3 L592 245.9 L608 248.3 L624 249.6 L640 248.9 L656 253.9 L672 254.3 L688 250.4 L704 253.2 L720 244.6 L736 241 L752 237.2 L768 233.1 L784 239.2 L800 239.9 L816 240.1 L832 239.3 L848 238.8 L864 239.2 L880 237.2 L896 241.7 L912 240.4 L928 244.7 L944 247.6 L960 249.2 L976 254.3 L992 254.8 L1008 251.4 L1024 250.3 L1040 243.7 L1056 242.4 L1072 243 L1088 244.9 L1104 243.3 L1120 242.8 L1136 239.9 L1152 235.4 L1168 236.1 L1184 237.2 L1200 234.6 L1200 268 Z" fill="#161A19" opacity=".55"/>
+<rect y="268" width="1200" height="32" fill="#161A19"/>
+<g id="motif-vixygrey" transform="translate(1000 268) scale(1)">
+<circle cx="18" cy="-144" r="80" fill="url(#moon)"/>
+<g fill="#161A19">
+<path d="M-82 0 V-58 L-66 -84 L-50 -58 V-66 H-28 L0 -108 L28 -66 H46 V-74 L60 -100 L74 -74 V0 Z"/>
+<path d="M-7 -72 V-126 H13 V-72 Z"/>
+<path d="M-10 -126 L3 -186 L16 -126 Z"/>
+<path d="M-74 -58 V-90 L-66 -116 L-58 -90 V-58 Z"/>
+<path d="M54 -80 V-104 L60 -128 L66 -104 V-80 Z"/>
+<path d="M-40 0 V-14 H44 V0 Z"/>
+<path d="M1 -186 a2 2 0 1 0 4 0 a2 2 0 1 0 -4 0 Z"/>
+</g>
+<path d="M-24 -71 V-77 M-19 -78 V-84 M-14 -85 V-91 M-9 -92 V-98 M15 -92 V-98 M20 -85 V-91 M25 -78 V-84 M30 -71 V-77 M50 -82 V-87 M54 -89 V-94 M66 -89 V-94 M70 -82 V-87" stroke="#161A19" stroke-width="1.3" stroke-linecap="round"/>
+<path d="M-1 -102 h8 v-8 a4 4 0 0 0 -8 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M-1 -102 h8 v-8 a4 4 0 0 0 -8 0 Z" fill="#A8E88F"/>
+<path d="M-2 -44 h10 v-14 a5 5 0 0 0 -10 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M-2 -44 h10 v-14 a5 5 0 0 0 -10 0 Z" fill="#A8E88F"/>
+<path d="M-42 -30 h7 v-11 a3.5 3.5 0 0 0 -7 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M-42 -30 h7 v-11 a3.5 3.5 0 0 0 -7 0 Z" fill="#A8E88F"/>
+<path d="M38 -30 h7 v-11 a3.5 3.5 0 0 0 -7 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M38 -30 h7 v-11 a3.5 3.5 0 0 0 -7 0 Z" fill="#A8E88F"/>
+<path d="M-69 -44 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M-69 -44 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F"/>
+<path d="M57 -50 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M57 -50 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F"/>
+<path d="M-30 -56 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M-30 -56 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F"/>
+<path d="M30 -56 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F" opacity=".7" filter="url(#glow)"/>
+<path d="M30 -56 h6 v-9 a3 3 0 0 0 -6 0 Z" fill="#A8E88F"/>
+<g transform="translate(-86 0) rotate(-6)" stroke="#161A19" fill="none" stroke-linecap="round">
+<path d="M0 0 Q-3.6 -13.2 -10.8 -24" stroke-width="1.6"/>
+<path d="M-1.1 -3.7 l-6.5 -4.1 M-1.1 -3.7 l6.5 -4.1M-2.4 -7.3 l-5.8 -3.6 M-2.4 -7.3 l5.8 -3.6M-3.7 -10.9 l-5 -3.2 M-3.7 -10.9 l5 -3.2M-5.3 -14.3 l-4.3 -2.7 M-5.3 -14.3 l4.3 -2.7M-7 -17.6 l-3.6 -2.3 M-7 -17.6 l3.6 -2.3M-8.8 -20.9 l-2.9 -1.8 M-8.8 -20.9 l2.9 -1.8" stroke-width="1.2"/>
+</g>
+<g transform="translate(-80 0) rotate(4)" stroke="#161A19" fill="none" stroke-linecap="round">
+<path d="M0 0 Q3.3 -12.1 9.9 -22" stroke-width="1.6"/>
+<path d="M1 -3.4 l-6.5 -4.1 M1 -3.4 l6.5 -4.1M2.2 -6.7 l-5.8 -3.6 M2.2 -6.7 l5.8 -3.6M3.4 -10 l-5 -3.2 M3.4 -10 l5 -3.2M4.8 -13.1 l-4.3 -2.7 M4.8 -13.1 l4.3 -2.7M6.4 -16.2 l-3.6 -2.3 M6.4 -16.2 l3.6 -2.3M8.1 -19.1 l-2.9 -1.8 M8.1 -19.1 l2.9 -1.8" stroke-width="1.2"/>
+</g>
+<g transform="translate(78 0) rotate(14)" stroke="#161A19" fill="none" stroke-linecap="round">
+<path d="M0 0 Q4.2 -15.4 12.6 -28" stroke-width="1.6"/>
+<path d="M1.3 -4.3 l-6.5 -4.1 M1.3 -4.3 l6.5 -4.1M2.7 -8.6 l-5.8 -3.6 M2.7 -8.6 l5.8 -3.6M4.4 -12.7 l-5 -3.2 M4.4 -12.7 l5 -3.2M6.2 -16.7 l-4.3 -2.7 M6.2 -16.7 l4.3 -2.7M8.1 -20.6 l-3.6 -2.3 M8.1 -20.6 l3.6 -2.3M10.3 -24.3 l-2.9 -1.8 M10.3 -24.3 l2.9 -1.8" stroke-width="1.2"/>
+</g>
+<g transform="translate(84 0) rotate(-6)" stroke="#161A19" fill="none" stroke-linecap="round">
+<path d="M0 0 Q-3 -11 -9 -20" stroke-width="1.6"/>
+<path d="M-0.9 -3.1 l-6.5 -4.1 M-0.9 -3.1 l6.5 -4.1M-2 -6.1 l-5.8 -3.6 M-2 -6.1 l5.8 -3.6M-3.1 -9.1 l-5 -3.2 M-3.1 -9.1 l5 -3.2M-4.4 -11.9 l-4.3 -2.7 M-4.4 -11.9 l4.3 -2.7M-5.8 -14.7 l-3.6 -2.3 M-5.8 -14.7 l3.6 -2.3M-7.3 -17.4 l-2.9 -1.8 M-7.3 -17.4 l2.9 -1.8" stroke-width="1.2"/>
+</g>
+<path d="M101 -210 C80 -196 60 -200 36 -186 C20 -177 6 -176 -14 -186" stroke="#161A19" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M62 -197 C56 -212 46 -218 36 -220" stroke="#161A19" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M28 -182 C24 -168 16 -160 6 -158" stroke="#161A19" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g fill="#FFC2EC"><circle cx="36" cy="-223.4" r="3"/><circle cx="39.2" cy="-221.1" r="3"/><circle cx="38" cy="-217.2" r="3"/><circle cx="34" cy="-217.2" r="3"/><circle cx="32.8" cy="-221.1" r="3"/></g>
+<circle cx="36" cy="-220" r="1.3" fill="#F8F8F2"/>
+<g fill="#FFC2EC"><circle cx="-14" cy="-189.4" r="3"/><circle cx="-10.8" cy="-187.1" r="3"/><circle cx="-12" cy="-183.2" r="3"/><circle cx="-16" cy="-183.2" r="3"/><circle cx="-17.2" cy="-187.1" r="3"/></g>
+<circle cx="-14" cy="-186" r="1.3" fill="#F8F8F2"/>
+<g fill="#FFC2EC"><circle cx="6" cy="-161.4" r="3"/><circle cx="9.2" cy="-159.1" r="3"/><circle cx="8" cy="-155.2" r="3"/><circle cx="4" cy="-155.2" r="3"/><circle cx="2.8" cy="-159.1" r="3"/></g>
+<circle cx="6" cy="-158" r="1.3" fill="#F8F8F2"/>
+<g fill="#FFC2EC"><circle cx="76" cy="-203.1" r="2.7"/><circle cx="78.9" cy="-200.9" r="2.7"/><circle cx="77.8" cy="-197.5" r="2.7"/><circle cx="74.2" cy="-197.5" r="2.7"/><circle cx="73.1" cy="-200.9" r="2.7"/></g>
+<circle cx="76" cy="-200" r="1.2" fill="#F8F8F2"/>
+<g fill="#FFC2EC"><circle cx="50" cy="-194.7" r="2.4"/><circle cx="52.6" cy="-192.8" r="2.4"/><circle cx="51.6" cy="-189.8" r="2.4"/><circle cx="48.4" cy="-189.8" r="2.4"/><circle cx="47.4" cy="-192.8" r="2.4"/></g>
+<circle cx="50" cy="-192" r="1" fill="#F8F8F2"/>
+</g>
+<g mask="url(#mist-edge)"><rect x="477.9" y="178" width="722.1" height="90" filter="url(#mist)" mask="url(#mist-fade)" opacity=".35"/></g>
+<use href="#petal" transform="translate(579.6 108.1) rotate(181.1) scale(1.5)"/>
+<use href="#petal" transform="translate(666.4 116.3) rotate(330) scale(1.8)" opacity="0.9"/>
+<use href="#petal" transform="translate(869 147.9) rotate(187.7) scale(1.8)" opacity="0.9"/>
+<use href="#petal" transform="translate(729.2 225.9) rotate(184.9) scale(1.5)" opacity="0.9"/>
+<use href="#petal" transform="translate(833.4 91.3) rotate(353.8) scale(1.5)" opacity="0.8"/>
+<rect width="1200" height="300" filter="url(#grain)" opacity=".08"/>
+<text x="70" y="135" font-family="Liberation Serif, serif" font-size="76" letter-spacing="2" fill="#F8F8F2">vixygrey</text>
+<text x="74" y="178" font-family="Liberation Serif, serif" font-size="24" font-style="italic" letter-spacing="3" fill="#FFC2EC">the estate</text>
+<line x1="74" y1="198" x2="447.9" y2="198" stroke="#A8E88F" stroke-width="2"/>
+<text x="74" y="232" font-family="Liberation Sans, sans-serif" font-size="19" fill="#D5ECDC">Compliance-minded by day, unholy by night.</text>
+</svg>
