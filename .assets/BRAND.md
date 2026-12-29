@@ -14,30 +14,41 @@ Follow it for everything this file doesn't cover.
 | **Bio** | 🌸 Compliance-minded by day, unholy by night. Bites only bad architecture. |
 | **Avatar** | A vixen sitting before a full moon |
 
-**Masthead motif.** A gothic manor in silhouette under a full moon: a tall spired tower, a gabled roof with iron cresting, crimson lit windows, and thorny vines and ferns at its foot. A dark branch of cherry blossoms reaches in from the top-right corner across the moon, and a few loose petals drift toward the text.
+**Masthead motif.** A gothic manor in silhouette under a full moon: a tall spired tower, a gabled roof with iron cresting, leaf-green lit windows, and thorny vines and ferns at its foot. A dark branch of cherry blossoms reaches in from the top-right corner across the moon, and a few loose petals drift toward the text.
 
-**Avatar motif.** A vixen in silhouette, sitting in profile and looking up and to the left, framed by a full moon. A small crimson crescent-and-star sigil hovers above her brow, where a faint crimson glow marks her eye. Loose petals drift on either side of the moon.
+**Avatar motif.** A vixen in silhouette, sitting in profile and looking up and to the left, framed by a full moon. A small leaf-green crescent-and-star sigil hovers above her brow, where a faint leaf-green glow marks her eye. Loose petals drift on either side of the moon.
 
 **Why.** The masthead is the whole estate seen from the gate, and the blossom branch carries the 🌸 mark into the artwork. The avatar is the one who keeps it: the vixen of _vixygrey_ and VixenTec.
 
 ## Assets
 
-All artwork lives in `.assets/`. The pieces are finished raster images with the text baked in; there are no editable sources in the repo, so changes mean replacing the image.
+All artwork lives in `.assets/`.
+[Gildframe](https://github.com/vixygrey/gildframe) draws the masthead and social preview with `gildframe frame --motif vixygrey`, the front gate's motif.
+The avatar is a finished raster image with no editable source, so changing it means replacing the image; the 500×500 copy is the 2048×2048 master scaled down.
 
 | File | Size | Use |
 | --- | --- | --- |
-| `vixygrey-masthead.jpeg` | 3061×1312 (about 7:3) | Top of the profile README |
+| `vixygrey-masthead.png` | 2400×600 (4:1, 2× density) | Top of the profile README |
 | `vixygrey-social-preview.png` | 1280×640 (2:1) | Settings → General → Social preview |
+| `vixygrey-masthead.svg`, `vixygrey-social-preview.svg` | Sources | What `frame` draws |
 | `vixygrey-avatar-large-2.jpeg` | 2048×2048 (1:1) | Master copy of the avatar; use wherever a large square is needed |
 | `vixygrey-avatar-small-2.png` | 500×500 (1:1) | GitHub profile picture and other small avatar slots |
 
 The masthead and social preview share one composition: text block on the left, manor and moon on the right.
+Redraw them, from the repository's root, with:
+
+```sh
+gildframe frame --motif vixygrey --name vixygrey --room "the estate" --tagline "Compliance-minded by day, unholy by night." > .assets/vixygrey-masthead.svg
+gildframe frame --motif vixygrey --name vixygrey --room "the estate" --tagline "Compliance-minded by day, unholy by night." --png > .assets/vixygrey-masthead.png
+gildframe frame --size social --motif vixygrey --name vixygrey --room "the estate" --tagline "Compliance-minded by day, unholy by night." > .assets/vixygrey-social-preview.svg
+gildframe frame --size social --motif vixygrey --name vixygrey --room "the estate" --tagline "Compliance-minded by day, unholy by night." --png > .assets/vixygrey-social-preview.png
+```
 
 README embed:
 
 ```html
 <p align="center">
-  <img src="./.assets/vixygrey-masthead.jpeg" alt="vixygrey, the estate: a manor under a full moon, with crimson lit windows and a blossoming branch" width="100%">
+  <img src="./.assets/vixygrey-masthead.png" alt="vixygrey, the estate: a manor under a full moon, with leaf-green lit windows and a blossoming branch" width="100%">
 </p>
 ```
 
